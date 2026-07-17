@@ -1,0 +1,19 @@
+body{
+    background-image: url(Images/quick-ps-6CsREDPUK3Y-unsplash.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    border: white 2px dashed;
+    background-color: black;
+    color: #00ff73;
+    font-family: consolas, sans-serif;
+    font-size: 32px;
+}
+h1{
+    font-size: 64px;
+    font-family: "Press Start 2P";
+    font-style: italic;
+    font-weight: bold;
+    color: white;
+}
